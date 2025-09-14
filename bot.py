@@ -33,7 +33,7 @@ async def show_inline(message: types.Message):
 @dp.message_handler(lambda m: m.text == "Прибрати клавіатуру")
 async def remove(message: types.Message):
     await message.answer(
-        "Клавіатура прибрана",
+        "Клавіатура прибрана успішно",
         reply_markup=remove_keyboard
     )
     
