@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+
+# Віртуальні середовища
+venv/
+env/
+.env
+.venv/
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Docker
+*.log
+*.pid
+*.sqlite3
+*.db
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
